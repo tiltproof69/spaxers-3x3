@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hammers",
+        "double_axes",
+        "spades"
+      ]
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:copper_double_axe",
+    "H": "hammers:copper_hammer",
+    "P": "spades:copper_spade",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "spaxers:copper_spaxer",
+    "count": 1
+  }
+}

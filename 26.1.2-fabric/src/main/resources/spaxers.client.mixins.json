@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.marvvinekk.spaxers.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FirstPersonHandMixin",
+    "ThirdPersonHandMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

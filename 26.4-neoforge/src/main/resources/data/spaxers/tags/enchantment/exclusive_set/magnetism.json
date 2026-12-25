@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hammers:magnetism",
+      "required": false
+    },
+    {
+      "id": "double_axes:magnetism",
+      "required": false
+    },
+    {
+      "id": "spades:magnetism",
+      "required": false
+    }
+  ]
+}

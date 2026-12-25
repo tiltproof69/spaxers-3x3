@@ -1,0 +1,45 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "hammers"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "double_axes"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "spades"
+    }
+  ],
+  "type": "spaxers:fusion",
+  "group": "spaxers",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "double_axes:enhanced_golden_double_axe",
+      "data": 32767
+    },
+    "H": {
+      "item": "hammers:enhanced_golden_hammer",
+      "data": 32767
+    },
+    "P": {
+      "item": "spades:enhanced_golden_spade",
+      "data": 32767
+    },
+    "S": {
+      "type": "forge:ore_dict",
+      "ore": "es"
+    }
+  },
+  "result": {
+    "item": "spaxers:enhanced_golden_spaxer",
+    "count": 1
+  }
+}

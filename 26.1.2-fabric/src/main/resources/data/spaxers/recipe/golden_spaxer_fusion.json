@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hammers",
+        "double_axes",
+        "spades"
+      ]
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:golden_double_axe",
+    "H": "hammers:golden_hammer",
+    "P": "spades:golden_spade",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "spaxers:golden_spaxer",
+    "count": 1
+  }
+}

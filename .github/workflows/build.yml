@@ -1,0 +1,55 @@
+name: build
+
+on:
+  push:
+    branches: ['**']
+    tags-ignore: ['**']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: Only these folders, separated by spaces (empty = all)
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  versions:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        env:
+          ONLY: ${{ inputs.versions }}
+        run: echo "list=$(python3 tools/versions.py $ONLY)" >> "$GITHUB_OUTPUT"
+
+  jar:
+    name: ${{ matrix.v.folder }}
+    needs: versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        v: ${{ fromJson(needs.versions.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/jar
+        with:
+          folder: ${{ matrix.v.folder }}
+          gradle-java: ${{ matrix.v.gradle_java }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: spaxers-${{ matrix.v.folder }}
+          path: |
+            ${{ matrix.v.folder }}/build/libs/spaxers-*.jar
+            !${{ matrix.v.folder }}/build/libs/*-sources.jar
+          if-no-files-found: error

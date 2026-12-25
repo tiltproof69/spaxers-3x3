@@ -1,0 +1,43 @@
+plugins {
+    id 'net.neoforged.moddev.legacyforge' version '2.0.143'
+}
+
+version = '2.3'
+group = 'com.marvvinekk.spaxers'
+base.archivesName = 'spaxers-forge-1.20.1'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+legacyForge {
+    version = "1.20.1-47.4.22"
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        spaxers {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar') {
+	from('../LICENSE') {
+		into 'META-INF'
+	}
+}

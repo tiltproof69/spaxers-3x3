@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hammers:seismic_shift",
+      "required": false
+    },
+    {
+      "id": "double_axes:seismic_shift",
+      "required": false
+    },
+    {
+      "id": "spades:seismic_shift",
+      "required": false
+    }
+  ]
+}

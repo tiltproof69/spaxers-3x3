@@ -1,0 +1,86 @@
+name: publish
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: Only these folders, separated by spaces (empty = all)
+        default: ''
+      site:
+        description: Where to
+        type: choice
+        options: [both, curseforge, modrinth]
+        default: both
+      upload:
+        description: Really upload (needs PUBLISH_ENABLED too)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+env:
+  UPLOAD: ${{ vars.PUBLISH_ENABLED == 'true' && (github.event_name == 'push' || inputs.upload) && '--upload' || '' }}
+
+jobs:
+  versions:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: list
+        env:
+          ONLY: ${{ inputs.versions }}
+        run: echo "list=$(python3 tools/versions.py $ONLY)" >> "$GITHUB_OUTPUT"
+
+  jar:
+    name: ${{ matrix.v.folder }}
+    needs: versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        v: ${{ fromJson(needs.versions.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/jar
+        with:
+          folder: ${{ matrix.v.folder }}
+          gradle-java: ${{ matrix.v.gradle_java }}
+      - name: CurseForge
+        if: ${{ inputs.site != 'modrinth' }}
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+        run: python3 tools/publish.py ${{ matrix.v.folder }} curseforge $UPLOAD
+      - name: Modrinth
+        if: ${{ !cancelled() && inputs.site != 'curseforge' }}
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
+          MODRINTH_PROJECT_ID: ${{ vars.MODRINTH_PROJECT_ID }}
+        run: python3 tools/publish.py ${{ matrix.v.folder }} modrinth $UPLOAD
+
+  github-release:
+    name: GitHub release
+    needs: jar
+    if: ${{ github.event_name == 'push' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/release_notes.py > notes.md
+          cat notes.md
+          if [ -n "$UPLOAD" ]; then gh release create "$GITHUB_REF_NAME" --title "Spaxers 3x3! ${GITHUB_REF_NAME#v}" --notes-file notes.md; fi

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "BEB",
+    " E "
+  ],
+  "key": {
+    "B": "#minecraft:logs",
+    "E": "#forge:es"
+  },
+  "result": {
+    "id": "spaxers:enhanced_wooden_spaxer",
+    "count": 1
+  }
+}

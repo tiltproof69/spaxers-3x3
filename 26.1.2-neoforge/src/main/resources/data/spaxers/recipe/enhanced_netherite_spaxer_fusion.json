@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hammers"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "double_axes"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spades"
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:enhanced_netherite_double_axe",
+    "H": "hammers:enhanced_netherite_hammer",
+    "P": "spades:enhanced_netherite_spade",
+    "S": "#forge:es"
+  },
+  "result": {
+    "id": "spaxers:enhanced_netherite_spaxer",
+    "count": 1
+  }
+}

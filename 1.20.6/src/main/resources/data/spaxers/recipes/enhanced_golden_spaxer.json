@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "BEB",
+    " E "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:gold_block"
+    },
+    "E": {
+      "tag": "forge:es"
+    }
+  },
+  "result": {
+    "id": "spaxers:enhanced_golden_spaxer",
+    "count": 1
+  }
+}

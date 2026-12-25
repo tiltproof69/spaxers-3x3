@@ -1,0 +1,69 @@
+package com.marvvinekk.spaxers.area;
+
+import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.item.ItemDisplayContext;
+import net.minecraft.util.Mth;
+import net.minecraft.core.BlockPos;
+import net.minecraft.client.renderer.texture.OverlayTexture;
+import net.minecraft.client.renderer.item.ItemStackRenderState;
+import net.minecraft.client.renderer.item.ItemModelResolver;
+import net.minecraft.client.renderer.entity.state.EntityRenderState;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.EntityRenderer;
+import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.LevelRenderer;
+
+import com.mojang.math.Axis;
+import com.mojang.blaze3d.vertex.PoseStack;
+
+public class WhirlwindRenderer extends EntityRenderer<WhirlwindEntity, WhirlwindRenderer.State> {
+	private static final int FULL_BRIGHT = 0xF000F0;
+	private final ItemModelResolver items;
+
+	public static class State extends EntityRenderState {
+		final ItemStackRenderState item = new ItemStackRenderState();
+		Vec3 at = Vec3.ZERO;
+		float yaw;
+		float spin;
+		int glow;
+	}
+
+	public WhirlwindRenderer(EntityRendererProvider.Context context) {
+		super(context);
+		this.items = context.getItemModelResolver();
+	}
+
+	@Override
+	protected AABB getBoundingBoxForCulling(WhirlwindEntity axe) {
+		return axe.cullingBox();
+	}
+
+	@Override
+	public State createRenderState() {
+		return new State();
+	}
+
+	@Override
+	public void extractRenderState(WhirlwindEntity axe, State state, float partialTick) {
+		super.extractRenderState(axe, state, partialTick);
+		Vec3 direction = axe.offset();
+		state.at = direction.scale(axe.progress(partialTick));
+		state.yaw = (float) (Mth.atan2(direction.x, direction.z) * Mth.RAD_TO_DEG);
+		state.spin = (axe.tickCount + partialTick) * 48.0F;
+		state.glow = axe.blazing() ? FULL_BRIGHT : LevelRenderer.getLightColor(axe.level(), BlockPos.containing(axe.position().add(state.at)));
+		this.items.updateForNonLiving(state.item, axe.item(), ItemDisplayContext.FIXED, axe);
+	}
+
+	@Override
+	public void render(State state, PoseStack poseStack, MultiBufferSource buffers, int packedLight) {
+		poseStack.pushPose();
+		poseStack.translate(state.at.x, state.at.y, state.at.z);
+		poseStack.mulPose(Axis.YP.rotationDegrees(state.yaw));
+		poseStack.mulPose(Axis.XP.rotationDegrees(state.spin));
+		poseStack.scale(1.25F, 1.25F, 1.25F);
+		state.item.render(poseStack, buffers, state.glow, OverlayTexture.NO_OVERLAY);
+		poseStack.popPose();
+		super.render(state, poseStack, buffers, packedLight);
+	}
+}

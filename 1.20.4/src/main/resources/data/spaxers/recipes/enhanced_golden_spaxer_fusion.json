@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hammers"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "double_axes"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spades"
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "double_axes:enhanced_golden_double_axe"
+    },
+    "H": {
+      "item": "hammers:enhanced_golden_hammer"
+    },
+    "P": {
+      "item": "spades:enhanced_golden_spade"
+    },
+    "S": {
+      "tag": "forge:es"
+    }
+  },
+  "result": {
+    "item": "spaxers:enhanced_golden_spaxer",
+    "count": 1
+  }
+}

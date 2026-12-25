@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.spaxers.magnetism"
+  },
+  "supported_items": "#marvvinekk:area_tools",
+  "weight": 5,
+  "max_level": 1,
+  "min_cost": {
+    "base": 5,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 55,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "any"
+  ],
+  "exclusive_set": "#spaxers:exclusive_set/magnetism"
+}

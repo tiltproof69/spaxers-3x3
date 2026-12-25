@@ -1,0 +1,42 @@
+name: server test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['release-test/**']
+
+permissions:
+  contents: read
+
+jobs:
+  server:
+    name: ${{ matrix.folder }} on ${{ matrix.minecraft || matrix.folder }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - { folder: '1.12.2', gradle: 17 }
+          - { folder: '1.16.5', gradle: 21 }
+          - { folder: '1.20.1-forge', gradle: 25 }
+          - { folder: '1.20.1-fabric', gradle: 21 }
+          - { folder: '1.21.1', gradle: 21 }
+          - { folder: '26.4-neoforge', gradle: 25 }
+          - { folder: '26.4-fabric', gradle: 25 }
+          - { folder: '26.4-neoforge', gradle: 25, minecraft: '26.4.1', args: '--minecraft 26.4.1 --server 26.4.1.5-beta' }
+          - { folder: '26.4-fabric', gradle: 25, minecraft: '26.4.1', args: '--minecraft 26.4.1 --fabric-api 0.170.1+26.4.1' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/jar
+        with:
+          folder: ${{ matrix.folder }}
+          gradle-java: ${{ matrix.gradle }}
+      - run: python3 tools/server_test.py ${{ matrix.folder }} ${{ matrix.args }}
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: server-${{ matrix.folder }}-${{ matrix.minecraft || 'default' }}
+          path: build/server-test/*/console.log
+          if-no-files-found: ignore

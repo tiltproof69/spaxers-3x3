@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "spaxers:items/enhanced_iron_spaxer"
+  }
+}

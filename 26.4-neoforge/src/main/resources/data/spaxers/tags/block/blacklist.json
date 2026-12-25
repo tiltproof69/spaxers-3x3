@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#hammers:blacklist",
+      "required": false
+    },
+    {
+      "id": "#double_axes:blacklist",
+      "required": false
+    },
+    {
+      "id": "#spades:blacklist",
+      "required": false
+    }
+  ]
+}

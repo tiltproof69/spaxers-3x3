@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hammers",
+        "double_axes",
+        "spades"
+      ]
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:enhanced_wooden_double_axe",
+    "H": "hammers:enhanced_wooden_hammer",
+    "P": "spades:enhanced_wooden_spade",
+    "S": "#forge:es"
+  },
+  "result": {
+    "id": "spaxers:enhanced_wooden_spaxer",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "BEB",
+    " E "
+  ],
+  "key": {
+    "B": "minecraft:smooth_stone",
+    "E": "#forge:es"
+  },
+  "result": {
+    "id": "spaxers:enhanced_stone_spaxer",
+    "count": 1
+  }
+}

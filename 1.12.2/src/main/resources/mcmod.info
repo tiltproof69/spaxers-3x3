@@ -1,0 +1,20 @@
+[
+  {
+    "modid": "spaxers",
+    "name": "Spaxers 3x3!",
+    "description": "Pickaxe, axe and shovel in one: spaxers break a 3x3 of anything in one swing. Fuse a hammer, a double axe and a spade into one, enchantments included. Part of the 3x3 family with Hammers, Double Axes and Spades.",
+    "version": "2.3",
+    "credits": "Dev & Artist: Marvvinekk",
+    "logoFile": "logo.png",
+    "mcversion": "1.12.2",
+    "url": "https://www.curseforge.com/members/marvvinekk/projects",
+    "updateUrl": "",
+    "authorList": [
+      "Marvvinekk"
+    ],
+    "dependencies": [],
+    "dependants": [],
+    "requiredMods": [],
+    "useDependencyInformation": "true"
+  }
+]

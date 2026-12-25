@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "spaxers:enhanced_diamond_spaxer",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "spaxers:enhanced_netherite_spaxer"
+  }
+}

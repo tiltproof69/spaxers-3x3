@@ -1,0 +1,23 @@
+[
+  { "folder": "1.12.2", "loader": "forge", "minecraft": ["1.12.2"], "java": 8, "gradle_java": 17, "server": "14.23.5.2860" },
+  { "folder": "1.16.5", "loader": "forge", "minecraft": ["1.16.5"], "java": 8, "gradle_java": 21, "server": "36.2.42" },
+  { "folder": "1.17.1", "loader": "forge", "minecraft": ["1.17.1"], "java": 16, "gradle_java": 21, "server": "37.1.1" },
+  { "folder": "1.18.2", "loader": "forge", "minecraft": ["1.18.2"], "java": 17, "gradle_java": 21, "server": "40.3.11" },
+  { "folder": "1.19.2", "loader": "forge", "minecraft": ["1.19.2"], "java": 17, "gradle_java": 21, "server": "43.5.1" },
+  { "folder": "1.19.4", "loader": "forge", "minecraft": ["1.19.4"], "java": 17, "gradle_java": 21, "server": "45.4.1" },
+  { "folder": "1.20.1-forge", "loader": "forge", "minecraft": ["1.20.1"], "java": 17, "gradle_java": 25, "server": "47.4.22" },
+  { "folder": "1.20.1-fabric", "loader": "fabric", "minecraft": ["1.20.1"], "java": 17, "gradle_java": 21, "server": "0.14.21", "fabric_api": "0.90.7+1.20.1" },
+  { "folder": "1.20.4", "loader": "neoforge", "minecraft": ["1.20.4"], "java": 17, "gradle_java": 21, "server": "20.4.249" },
+  { "folder": "1.20.6", "loader": "neoforge", "minecraft": ["1.20.6"], "java": 21, "gradle_java": 21, "server": "20.6.137" },
+  { "folder": "1.21.1", "loader": "neoforge", "minecraft": ["1.21.1"], "java": 21, "gradle_java": 21, "server": "21.1.176" },
+  { "folder": "1.21.4", "loader": "neoforge", "minecraft": ["1.21.4"], "java": 21, "gradle_java": 21, "server": "21.4.137" },
+  { "folder": "1.21.8-neoforge", "loader": "neoforge", "minecraft": ["1.21.8"], "java": 21, "gradle_java": 21, "server": "21.8.31" },
+  { "folder": "1.21.8-fabric", "loader": "fabric", "minecraft": ["1.21.8"], "java": 21, "gradle_java": 21, "server": "0.17.2", "fabric_api": "0.133.0+1.21.8" },
+  { "folder": "26.1.2-neoforge", "loader": "neoforge", "minecraft": ["26.1.2"], "java": 25, "gradle_java": 25, "server": "26.1.2.95" },
+  { "folder": "26.1.2-fabric", "loader": "fabric", "minecraft": ["26.1.2"], "java": 25, "gradle_java": 25, "server": "0.19.3", "fabric_api": "0.155.2+26.1.2" },
+  { "folder": "26.2-neoforge", "loader": "neoforge", "minecraft": ["26.2"], "java": 25, "gradle_java": 25, "server": "26.2.0.93" },
+  { "folder": "26.3-neoforge", "loader": "neoforge", "minecraft": ["26.3"], "java": 25, "gradle_java": 25, "server": "26.3.0.99" },
+  { "folder": "26.3-fabric", "loader": "fabric", "minecraft": ["26.3"], "java": 25, "gradle_java": 25, "server": "0.20.1", "fabric_api": "0.165.0+26.3" },
+  { "folder": "26.4-neoforge", "loader": "neoforge", "minecraft": ["26.4", "26.4.1"], "java": 25, "gradle_java": 25, "server": "26.4.0.34-beta", "channel": "beta" },
+  { "folder": "26.4-fabric", "loader": "fabric", "minecraft": ["26.4", "26.4.1"], "java": 25, "gradle_java": 25, "server": "0.20.1", "fabric_api": "0.169.4+26.4" }
+]

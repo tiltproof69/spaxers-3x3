@@ -1,0 +1,252 @@
+{
+  "parent": "spaxers:tools/efficiency",
+  "display": {
+    "icon": {
+      "item": "spaxers:golden_spaxer"
+    },
+    "title": {
+      "translate": "advancements.spaxers.mending.title"
+    },
+    "description": {
+      "translate": "advancements.spaxers.mending.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_diamond_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:diamond_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_golden_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:golden_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_iron_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:iron_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_netherite_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:netherite_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_stone_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:stone_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_wooden_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:wooden_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_diamond_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_diamond_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_golden_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_golden_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_iron_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_iron_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_netherite_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_netherite_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_stone_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_stone_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_wooden_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_wooden_spaxer",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_spaxer",
+      "has_enhanced_diamond_spaxer",
+      "has_enhanced_golden_spaxer",
+      "has_enhanced_iron_spaxer",
+      "has_enhanced_netherite_spaxer",
+      "has_enhanced_stone_spaxer",
+      "has_enhanced_wooden_spaxer",
+      "has_golden_spaxer",
+      "has_iron_spaxer",
+      "has_netherite_spaxer",
+      "has_stone_spaxer",
+      "has_wooden_spaxer"
+    ]
+  ]
+}

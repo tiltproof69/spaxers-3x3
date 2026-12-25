@@ -1,0 +1,90 @@
+{
+  "parent": "spaxers:tools/root",
+  "display": {
+    "icon": {
+      "item": "spaxers:enhanced_iron_spaxer"
+    },
+    "title": {
+      "translate": "advancements.spaxers.enhanced.title"
+    },
+    "description": {
+      "translate": "advancements.spaxers.enhanced.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_enhanced_diamond_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_diamond_spaxer"
+          }
+        ]
+      }
+    },
+    "has_enhanced_golden_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_golden_spaxer"
+          }
+        ]
+      }
+    },
+    "has_enhanced_iron_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_iron_spaxer"
+          }
+        ]
+      }
+    },
+    "has_enhanced_netherite_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_netherite_spaxer"
+          }
+        ]
+      }
+    },
+    "has_enhanced_stone_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_stone_spaxer"
+          }
+        ]
+      }
+    },
+    "has_enhanced_wooden_spaxer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spaxers:enhanced_wooden_spaxer"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_enhanced_diamond_spaxer",
+      "has_enhanced_golden_spaxer",
+      "has_enhanced_iron_spaxer",
+      "has_enhanced_netherite_spaxer",
+      "has_enhanced_stone_spaxer",
+      "has_enhanced_wooden_spaxer"
+    ]
+  ]
+}

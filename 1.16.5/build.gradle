@@ -1,0 +1,55 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '[6.0.24,6.2)'
+}
+
+version = '2.3'
+group = 'com.marvvinekk.spaxers'
+base.archivesName = 'spaxers-forge-1.16.5'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(8)
+
+minecraft {
+    mappings channel: 'snapshot', version: '20201028-1.16.3'
+
+
+    copyIdeResources = true
+
+    runs {
+        client {
+            property 'minecraft.api.auth.host', 'http://127.0.0.1:9'
+            property 'minecraft.api.account.host', 'http://127.0.0.1:9'
+            property 'minecraft.api.session.host', 'http://127.0.0.1:9'
+            property 'minecraft.api.services.host', 'http://127.0.0.1:9'
+        }
+
+        server {
+        }
+
+        configureEach {
+            workingDirectory project.file('run')
+
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                spaxers {
+                    source sourceSets.main
+                }
+            }
+        }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.16.5-36.2.42'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar') {
+	from('../LICENSE') {
+		into 'META-INF'
+	}
+}

@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hammers"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "double_axes"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "spades"
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:enhanced_stone_double_axe",
+    "H": "hammers:enhanced_stone_hammer",
+    "P": "spades:enhanced_stone_spade",
+    "S": "#forge:es"
+  },
+  "result": {
+    "id": "spaxers:enhanced_stone_spaxer",
+    "count": 1
+  }
+}

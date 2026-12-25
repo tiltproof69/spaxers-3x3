@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.spaxers.molten_core"
+  },
+  "supported_items": "#marvvinekk:area_tools",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "any"
+  ],
+  "exclusive_set": "#spaxers:exclusive_set/molten_core"
+}

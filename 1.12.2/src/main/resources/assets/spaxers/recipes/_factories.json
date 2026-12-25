@@ -1,0 +1,5 @@
+{
+  "recipes": {
+    "fusion": "com.marvvinekk.spaxers.recipe.FusionRecipe$Factory"
+  }
+}

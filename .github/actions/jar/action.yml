@@ -1,0 +1,34 @@
+name: build one version
+description: Installs the Java versions the mod needs and builds one folder
+inputs:
+  folder:
+    description: Version folder, for example 1.21.1
+    required: true
+  gradle-java:
+    description: The Java that Gradle itself runs on
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-java@v6
+      with:
+        distribution: temurin
+        java-version: |
+          8
+          16
+          17
+          21
+          25
+    - uses: gradle/actions/setup-gradle@v6
+    - shell: bash
+      working-directory: ${{ inputs.folder }}
+      env:
+        GRADLE_JAVA: JAVA_HOME_${{ inputs.gradle-java }}_X64
+      run: |
+        export JAVA_HOME="${!GRADLE_JAVA}"
+        chmod +x gradlew
+        for pause in 30 90 0; do
+          ./gradlew build --console=plain && exit 0
+          [ "$pause" = 0 ] || sleep "$pause"
+        done
+        exit 1

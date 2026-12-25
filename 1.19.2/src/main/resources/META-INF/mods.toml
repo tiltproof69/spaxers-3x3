@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+issueTrackerURL="https://github.com/tiltproof69/spaxers-3x3/issues"
+
+[[mods]]
+modId="spaxers"
+version="2.3"
+displayName="Spaxers 3x3!"
+displayURL="https://www.curseforge.com/members/marvvinekk/projects"
+logoFile="logo.png"
+credits="Dev & Artist: Marvvinekk"
+authors="Marvvinekk"
+description="Pickaxe, axe and shovel in one: spaxers break a 3x3 of anything in one swing. Fuse a hammer, a double axe and a spade into one, enchantments included. Part of the 3x3 family with Hammers, Double Axes and Spades."
+
+[[dependencies.spaxers]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43.2,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.spaxers]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2]"
+    ordering="NONE"
+    side="BOTH"

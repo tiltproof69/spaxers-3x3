@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "spaxers:wooden_spaxer",
+    "spaxers:stone_spaxer",
+    "spaxers:copper_spaxer",
+    "spaxers:iron_spaxer",
+    "spaxers:golden_spaxer",
+    "spaxers:diamond_spaxer",
+    "spaxers:netherite_spaxer",
+    "spaxers:enhanced_wooden_spaxer",
+    "spaxers:enhanced_stone_spaxer",
+    "spaxers:enhanced_copper_spaxer",
+    "spaxers:enhanced_iron_spaxer",
+    "spaxers:enhanced_golden_spaxer",
+    "spaxers:enhanced_diamond_spaxer",
+    "spaxers:enhanced_netherite_spaxer"
+  ]
+}

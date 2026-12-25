@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "hammers"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "double_axes"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "spades"
+    }
+  ],
+  "type": "spaxers:fusion",
+  "group": "spaxers",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "double_axes:diamond_double_axe",
+      "data": 32767
+    },
+    "H": {
+      "item": "hammers:diamond_hammer",
+      "data": 32767
+    },
+    "P": {
+      "item": "spades:diamond_spade",
+      "data": 32767
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "spaxers:diamond_spaxer",
+    "count": 1
+  }
+}

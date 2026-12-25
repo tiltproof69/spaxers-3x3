@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "id": "spaxers:iron_spaxer"
+    },
+    "title": {
+      "translate": "advancements.spaxers.root.title"
+    },
+    "description": {
+      "translate": "advancements.spaxers.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:block/stone_bricks"
+  },
+  "criteria": {
+    "has_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spaxers:copper_spaxer",
+              "spaxers:diamond_spaxer",
+              "spaxers:golden_spaxer",
+              "spaxers:iron_spaxer",
+              "spaxers:netherite_spaxer",
+              "spaxers:stone_spaxer",
+              "spaxers:wooden_spaxer",
+              "spaxers:enhanced_copper_spaxer",
+              "spaxers:enhanced_diamond_spaxer",
+              "spaxers:enhanced_golden_spaxer",
+              "spaxers:enhanced_iron_spaxer",
+              "spaxers:enhanced_netherite_spaxer",
+              "spaxers:enhanced_stone_spaxer",
+              "spaxers:enhanced_wooden_spaxer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tool"
+    ]
+  ]
+}

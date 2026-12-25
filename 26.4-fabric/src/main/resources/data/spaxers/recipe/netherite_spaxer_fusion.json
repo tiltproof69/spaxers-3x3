@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hammers",
+        "double_axes",
+        "spades"
+      ]
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:netherite_double_axe",
+    "H": "hammers:netherite_hammer",
+    "P": "spades:netherite_spade",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "spaxers:netherite_spaxer",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+allprojects {
+    afterEvaluate { p ->
+        p.tasks.register('fetchMcSources') {
+            doLast {
+                def mc = p.configurations.getByName('minecraft').resolvedConfiguration.resolvedArtifacts.collect { it.moduleVersion.id }
+                mc.each { id ->
+                    def dep = p.dependencies.create("${id.group}:${id.name}:${id.version}:sources")
+                    p.configurations.detachedConfiguration(dep).resolve().each { println "sources: ${it.name}" }
+                }
+            }
+        }
+    }
+}

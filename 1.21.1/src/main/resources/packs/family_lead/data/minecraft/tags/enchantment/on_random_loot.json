@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "spaxers:seismic_shift",
+    "spaxers:tunneler",
+    "spaxers:magnetism",
+    "spaxers:molten_core",
+    "spaxers:radiance"
+  ]
+}

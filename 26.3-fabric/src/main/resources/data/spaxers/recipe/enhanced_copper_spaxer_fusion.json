@@ -1,0 +1,29 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "hammers",
+        "double_axes",
+        "spades"
+      ]
+    }
+  ],
+  "type": "spaxers:fusion",
+  "category": "equipment",
+  "pattern": [
+    "AHP",
+    " S ",
+    " S "
+  ],
+  "key": {
+    "A": "double_axes:enhanced_copper_double_axe",
+    "H": "hammers:enhanced_copper_hammer",
+    "P": "spades:enhanced_copper_spade",
+    "S": "#forge:es"
+  },
+  "result": {
+    "id": "spaxers:enhanced_copper_spaxer",
+    "count": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "spaxers",
+  "version": "2.3",
+  "name": "Spaxers 3x3!",
+  "description": "Pickaxe, axe and shovel in one: spaxers break a 3x3 of anything in one swing. Fuse a hammer, a double axe and a spade into one, enchantments included. Part of the 3x3 family with Hammers, Double Axes and Spades.",
+  "authors": [
+    "Marvvinekk"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/marvvinekk/projects",
+    "issues": "https://github.com/tiltproof69/spaxers-3x3/issues"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.marvvinekk.spaxers.SpaxersMod"
+    ],
+    "client": [
+      "com.marvvinekk.spaxers.SpaxersClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "spaxers.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "accessWidener": "META-INF/spaxers.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.4 <26.5",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
