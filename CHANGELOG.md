@@ -9,7 +9,7 @@ Rebuilt from the ground up, and now called **Spaxers 3x3!** The old bundle had h
 - Your old hammers, double axes and spades stay if you also install Hammers, Double Axes and Spades 3x3! (2.3 or newer). For every one that's missing, its tools turn into spaxers of the same material, and that's for good. So put them in before you open the world, and make a backup.
 
 **New**
-- **21 versions** in one go: Minecraft 1.12.2 to 26.4.1, on Forge, NeoForge and Fabric.
+- **22 versions** in one go: Minecraft 1.12.2 to 26.4.1, on Forge, NeoForge and Fabric.
 - **Enhanced spaxers** in every material, and **copper spaxers** (1.17.1 and newer).
 - **Craft them on their own**: three blocks of iron over two sticks, for example. You don't need the other tools for it anymore.
 - **Fusion**: with the other three mods installed, a hammer, a double axe and a spade over two sticks still make a spaxer. Same material, all normal or all Enhanced. Their enchantments come along.

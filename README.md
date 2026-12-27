@@ -44,7 +44,7 @@ Big logs are easiest to share through [mclo.gs](https://mclo.gs).
 | Loader | Minecraft |
 |---|---|
 | **NeoForge** | 26.4.1 · 26.4 (both beta, NeoForge itself is still beta there) · 26.3 · 26.2 · 26.1.2 · 1.21.8 · 1.21.4 · 1.21.1 · 1.20.6 · 1.20.4 |
-| **Fabric** | 26.4.1 · 26.4 · 26.3 · 26.1.2 · 1.21.8 · 1.20.1 (needs Fabric API) |
+| **Fabric** | 26.4.1 · 26.4 · 26.3 · 26.1.2 · 1.21.8 · 1.20.1 · 1.19.2 (needs Fabric API) |
 | **Forge** | 1.20.1 · 1.19.4 · 1.19.2 · 1.18.2 · 1.17.1 · 1.16.5 · 1.12.2 |
 
 The jars are on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/tools-extension/files) and [Modrinth](https://modrinth.com/mod/spaxers-3x3/versions), not here.
@@ -65,7 +65,7 @@ cd 1.21.1
 
 The jar ends up in `build/libs/`. To look at it in IntelliJ, open the version's folder. `runClient` and `runServer` start the game.
 
-- **Java for Gradle:** 25 for `1.20.1-forge` and 26.x, 17 for `1.12.2`, 21 for the rest. The Java that Minecraft needs gets downloaded by itself,
+- **Java for Gradle:** 25 for `1.20.1-forge` and 26.x, 17 for `1.12.2` and `1.19.2-fabric`, 21 for the rest. The Java that Minecraft needs gets downloaded by itself,
   except for `1.12.2`, that one wants Java 8 installed too.
 - **1.12.2, first time only:** run `./gradlew --init-script mcsources.gradle fetchMcSources` before starting the game.
 

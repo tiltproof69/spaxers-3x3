@@ -1,0 +1,9 @@
+build/
+.gradle/
+run/
+runs/
+.idea/*
+!.idea/runConfigurations/
+*.iml
+out/
+bin/

@@ -4,6 +4,7 @@
   { "folder": "1.17.1", "loader": "forge", "minecraft": ["1.17.1"], "java": 16, "gradle_java": 21, "server": "37.1.1" },
   { "folder": "1.18.2", "loader": "forge", "minecraft": ["1.18.2"], "java": 17, "gradle_java": 21, "server": "40.3.11" },
   { "folder": "1.19.2", "loader": "forge", "minecraft": ["1.19.2"], "java": 17, "gradle_java": 21, "server": "43.5.1" },
+  { "folder": "1.19.2-fabric", "loader": "fabric", "minecraft": ["1.19.2"], "java": 17, "gradle_java": 17, "server": "0.14.9", "fabric_api": "0.77.0+1.19.2" },
   { "folder": "1.19.4", "loader": "forge", "minecraft": ["1.19.4"], "java": 17, "gradle_java": 21, "server": "45.4.1" },
   { "folder": "1.20.1-forge", "loader": "forge", "minecraft": ["1.20.1"], "java": 17, "gradle_java": 25, "server": "47.4.22" },
   { "folder": "1.20.1-fabric", "loader": "fabric", "minecraft": ["1.20.1"], "java": 17, "gradle_java": 21, "server": "0.14.21", "fabric_api": "0.90.7+1.20.1" },

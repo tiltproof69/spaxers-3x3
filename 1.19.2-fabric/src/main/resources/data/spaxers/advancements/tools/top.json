@@ -1,0 +1,37 @@
+{
+  "parent": "spaxers:tools/enhanced",
+  "display": {
+    "icon": {
+      "item": "spaxers:enhanced_netherite_spaxer"
+    },
+    "title": {
+      "translate": "advancements.spaxers.top.title"
+    },
+    "description": {
+      "translate": "advancements.spaxers.top.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spaxers:enhanced_netherite_spaxer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tool"
+    ]
+  ]
+}

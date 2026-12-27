@@ -20,6 +20,7 @@ jobs:
         include:
           - { folder: '1.12.2', gradle: 17 }
           - { folder: '1.16.5', gradle: 21 }
+          - { folder: '1.19.2-fabric', gradle: 17 }
           - { folder: '1.20.1-forge', gradle: 25 }
           - { folder: '1.20.1-fabric', gradle: 21 }
           - { folder: '1.21.1', gradle: 21 }
